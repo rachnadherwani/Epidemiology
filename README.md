@@ -12,12 +12,17 @@ methods, results and how to run it.
 | [NYC borough commuting epidemic](netlogo-nyc-borough-commuting-epidemic/) | NetLogo | Agent-based SEIR model on 2020 Census borough populations, with commuting into Manhattan |
 | [Philadelphia 1918 influenza](netlogo-philadelphia-1918-influenza/) | NetLogo | Agent-based model of the Liberty Loan parade and the timing of the city's closures |
 
-![Food-specific risk ratios](oswego-outbreak-investigation/figures/food_risk_ratios.png)
+## Figures
+
+| Oswego outbreak | Boarding school flu |
+|---|---|
+| ![Epidemic curve](oswego-outbreak-investigation/figures/epi_curve.png) | ![SIR fit](sir-model-boarding-school-flu/figures/sir_fit.png) |
+| ![Food-specific risk ratios](oswego-outbreak-investigation/figures/food_risk_ratios.png) | ![Prior immunity scenarios](sir-model-boarding-school-flu/figures/immunity_scenarios.png) |
 
 ## Running the projects
 
 - **Python:** `pip install numpy pandas scipy matplotlib`, then run the script in each folder.
 - **NetLogo:** install [NetLogo](https://ccl.northwestern.edu/netlogo/) 6.4 or later and open the `.nlogo` file.
 
-Related: [Biostatistics Projects](https://github.com/Lazykhaleesi/Biostatistics-Projects)
+Related: [Biostatistics Projects](https://github.com/rachnadherwani/Biostatistics-Projects)
 (survival analysis and case-control analysis in R).

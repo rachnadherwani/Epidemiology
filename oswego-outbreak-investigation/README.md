@@ -37,6 +37,9 @@ R package **epitools**, which reproduces the classic CDC teaching case.
   pattern. The median incubation period was **4 hours** (range 3 to 7 hours, n = 22 with a
   known meal time), which fits a preformed toxin such as *Staphylococcus aureus*
   enterotoxin.
+
+![Incubation period](figures/incubation.png)
+
 - One case fell ill at 3 PM on 18 April after a reported 11 AM meal, before the evening
   supper; this is flagged rather than dropped.
 - **Vanilla ice cream** stands out:

@@ -46,6 +46,11 @@ boys were reported ill.
 | Herd immunity threshold | about 75% |
 
 - The model reproduces the rise and peak closely (RMSE 16 boys; observed peak 298 on day 6).
+
+![SIR compartments over time](figures/sir_compartments.png)
+
+![Bootstrap distribution of R0](figures/r0_bootstrap.png)
+
 - **Prior immunity:** with 30% of boys immune, the model predicts about 490 ill instead of
   about 750; at 80% or more, no outbreak takes off
   ([`output/immunity_scenarios.csv`](output/immunity_scenarios.csv)).
