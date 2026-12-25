@@ -1,0 +1,27 @@
+SIR fit to the 1978 boarding school influenza outbreak (N = 763)
+
+                               estimate  ci_low  ci_high
+beta (per day)                    1.790   1.663    1.941
+gamma (per day)                   0.455   0.434    0.479
+I0 (day 0)                        0.552   0.247    0.997
+R0                                3.930   3.661    4.307
+mean infectious period (days)     2.196   2.087    2.302 
+
+Root mean squared error: 16.0 boys
+Herd immunity threshold (1 - 1/R0): 75%
+Predicted final size: 97.9% of boys (747); reported ill: 512 (67.1%)
+
+Final size if a share of boys had been immune at the start
+ immune_fraction  attack_rate_whole_school  boys_ill
+             0.0                     0.979     747.0
+             0.1                     0.871     664.0
+             0.2                     0.760     580.0
+             0.3                     0.644     492.0
+             0.4                     0.523     399.0
+             0.5                     0.393     300.0
+             0.6                     0.251     191.0
+             0.7                     0.086      66.0
+             0.8                     0.000       0.0
+             0.9                     0.000       0.0
+
+Sensitivity: susceptible fraction estimated at 1.000; AIC 85.7 vs 83.7 for the base model (lower is better), so the data give no support for prior immunity.

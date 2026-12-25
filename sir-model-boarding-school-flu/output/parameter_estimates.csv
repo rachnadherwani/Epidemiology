@@ -1,0 +1,6 @@
+,estimate,ci_low,ci_high
+beta (per day),1.79,1.663,1.941
+gamma (per day),0.455,0.434,0.479
+I0 (day 0),0.552,0.247,0.997
+R0,3.93,3.661,4.307
+mean infectious period (days),2.196,2.087,2.302

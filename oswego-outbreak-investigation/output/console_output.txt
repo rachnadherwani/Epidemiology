@@ -1,0 +1,39 @@
+Attendees interviewed: 75; ill: 46; overall attack rate: 61.3%
+
+Attack rate by sex
+      ill  total  attack_rate
+sex                         
+F     30     44        0.682
+M     16     31        0.516 
+
+Attack rate by age group
+            ill  total  attack_rate
+age_group                         
+<20         13     24        0.542
+20-39       10     19        0.526
+40-59       13     16        0.812
+60+         10     16        0.625 
+
+Cases with onset before the evening supper: 1 (meal times reported: ['11:00 AM'])
+Cases with no onset time recorded: 0
+
+Incubation period (n = 22 cases with known meal time): median 4.0 h, range 3.0 to 7.0 h
+
+Food-specific attack rates (sorted by risk ratio)
+               food  ate_ill  ate_total  ate_AR  not_ill  not_total  not_AR    RR  RR_low  RR_high  fisher_p  pct_cases_exposed
+  vanilla ice cream       43         54   0.796        3         21   0.143 5.574   1.938   16.030     0.000              0.935
+              cakes       27         40   0.675       19         35   0.543 1.243   0.857    1.804     0.342              0.587
+              jello       16         23   0.696       30         52   0.577 1.206   0.844    1.723     0.442              0.348
+        brown bread       18         27   0.667       28         48   0.583 1.143   0.799    1.635     0.622              0.391
+        fruit salad        4          6   0.667       42         69   0.609 1.095   0.603    1.989     1.000              0.087
+      cabbage salad       18         28   0.643       28         47   0.596 1.079   0.751    1.551     0.808              0.391
+          baked ham       29         46   0.630       17         29   0.586 1.075   0.737    1.569     0.809              0.630
+      mashed potato       23         37   0.622       23         38   0.605 1.027   0.717    1.471     1.000              0.500
+             coffee       19         31   0.613       27         44   0.614 0.999   0.693    1.439     1.000              0.413
+            spinach       26         43   0.605       20         32   0.625 0.967   0.674    1.388     1.000              0.565
+              rolls       21         37   0.568       25         38   0.658 0.863   0.600    1.240     0.482              0.457
+              water       13         24   0.542       33         51   0.647 0.837   0.550    1.274     0.450              0.283
+               milk        2          4   0.500       44         71   0.620 0.807   0.298    2.186     0.638              0.043
+chocolate ice cream       25         47   0.532       21         28   0.750 0.709   0.503    0.999     0.086              0.543 
+
+Most likely vehicle: vanilla ice cream (attack rate 80% in those who ate it vs 14% in those who did not; RR 5.6, 95% CI 1.9 to 16.0; 93% of cases ate it).
