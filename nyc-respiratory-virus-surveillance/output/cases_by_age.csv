@@ -1,0 +1,13 @@
+virus,age_group,cases,percent_of_cases
+Influenza,0-4,13231,18.5
+Influenza,5-17,20390,28.6
+Influenza,18-64,28595,40.0
+Influenza,65+,9188,12.9
+COVID-19,0-4,2195,10.4
+COVID-19,5-17,1727,8.2
+COVID-19,18-64,11573,55.0
+COVID-19,65+,5536,26.3
+RSV,0-4,5508,68.8
+RSV,5-17,987,12.3
+RSV,18-64,1106,13.8
+RSV,65+,404,5.0

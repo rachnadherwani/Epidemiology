@@ -1,0 +1,11 @@
+virus,borough,cases,rate_per_100k,ci_low,ci_high,rate_ratio_vs_rest_of_city,rr_ci_low,rr_ci_high
+Influenza,Bronx,13692,929.7,914.2,945.5,1.18,1.16,1.2
+Influenza,Brooklyn,22676,828.8,818.0,839.6,1.03,1.02,1.05
+Influenza,Manhattan,11804,696.7,684.2,709.4,0.83,0.81,0.85
+Influenza,Queens,19331,803.6,792.3,815.0,0.99,0.97,1.0
+Influenza,Staten Island,3905,787.7,763.2,812.8,0.97,0.94,1.0
+COVID-19,Bronx,4115,279.4,271.0,288.1,1.21,1.17,1.25
+COVID-19,Brooklyn,5770,210.9,205.5,216.4,0.84,0.81,0.86
+COVID-19,Manhattan,4232,249.8,242.3,257.4,1.06,1.02,1.09
+COVID-19,Queens,5561,231.2,225.1,237.3,0.96,0.93,0.99
+COVID-19,Staten Island,1354,273.1,258.8,288.1,1.15,1.09,1.22
